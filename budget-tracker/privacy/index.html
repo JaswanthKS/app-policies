@@ -11,15 +11,21 @@
 <ul>
 <li><b>Your Google account email, name and an account ID.</b> These come from Google sign-in and are used only to keep your data separate from other people's and to sync it across your phones.</li>
 <li><b>What you enter:</b> expenses (name, amount, date, category), income entries, your monthly budget, category limits, recurring bills, savings goals, one-tap buttons, and the categories you've chosen for items.</li>
-<li><b>On your phone only:</b> your appearance settings (light, dark or black mode and accent color) and a small summary for the home-screen widget (today's total and your one-tap buttons). These never leave the device.</li>
+<li><b>Crash and error reports:</b> if the app crashes or fails to save or sync, a report is sent through Google Firebase Crashlytics so the problem can be fixed. A report contains the technical error, your phone model, Android version and app version. It does not include your entries, amounts, email or name.</li>
+<li><b>Feedback you send:</b> if you use Settings → Send feedback, the message you write is saved so the developer can read it. If you leave the options ticked it also includes your phone model, Android version, app version, the last few technical errors the app hit, and the email address of your Google account so you can be answered. You can untick either option. Your entries and amounts are never attached.</li>
+<li><b>A random install ID:</b> the app creates a random code for each installation. It is attached to crash reports and feedback so the developer can tell whether several reports come from one phone or many. It is not linked to your Google account and is not an advertising ID.</li>
+<li><b>On your phone only:</b> your appearance settings (light, dark or black mode and accent color), your chosen display currency, your daily reminder time and app lock settings, a small summary for the home-screen widget (today's total and your one-tap buttons), and a short list of recent technical errors. These stay on the device unless you attach the errors to feedback.</li>
 </ul>
-<p>The app never sees your Google password. It does not connect to bank accounts, and it does not collect your location, contacts or device identifiers. It has no ads and no analytics.</p>
+<p>The app never sees your Google password. It does not connect to bank accounts, and it does not collect your location, contacts or advertising identifiers. The daily reminder and app lock (fingerprint or screen lock) are handled by your phone; the app never receives your fingerprint or face data. It has no ads and no advertising or usage analytics.</p>
 
 <h2>Where it's stored</h2>
-<p>Your data is stored in Google Firebase (Cloud Firestore) under your own account. Security rules allow only you to read or write it. A copy is kept on your phone so the app works offline. Data is encrypted in transit.</p>
+<p>Your data is stored in Google Firebase (Cloud Firestore) under your own account. Crash reports are stored in Firebase Crashlytics and kept for 90 days. Security rules allow only you to read or write your own data. Feedback you send is stored in a separate area that the app can only add to, never read back, and is kept for as long as it is useful to fix the problem or answer you. A copy is kept on your phone so the app works offline. Data is encrypted in transit.</p>
 
 <h2>Sharing</h2>
 <p>Your data is not sold or shared with anyone. The developer does not look at users' spending.</p>
+
+<h2>Feedback</h2>
+<p>Settings → Send feedback lets you write a bug report or idea inside the app. It is sent only when you press Send. There is also an “Email instead” option that opens your email app. To have feedback you sent removed, email <a href="mailto:contact@spacecuriosity.com?subject=Remove%20my%20Budget%20Tracker%20feedback">contact@spacecuriosity.com</a>; deleting your account does not automatically remove feedback you sent earlier.</p>
 
 <h2>Your choices</h2>
 <ul>
