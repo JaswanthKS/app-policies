@@ -11,15 +11,19 @@
 <ul>
 <li><b>Your Google account email, name and an account ID.</b> These come from Google sign-in and are used only to keep your data separate from other people's and to sync it across your phones.</li>
 <li><b>What you enter:</b> expenses (name, amount, date, category), income entries, your monthly budget, category limits, recurring bills, savings goals, one-tap buttons, and the categories you've chosen for items.</li>
+<li><b>Crash and error reports:</b> if the app crashes or fails to save or sync, a report is sent through Google Firebase Crashlytics so the problem can be fixed. A report contains the technical error, your phone model, Android version and app version. It does not include your entries, amounts, email or name.</li>
 <li><b>On your phone only:</b> your appearance settings (light, dark or black mode and accent color) and a small summary for the home-screen widget (today's total and your one-tap buttons). These never leave the device.</li>
 </ul>
-<p>The app never sees your Google password. It does not connect to bank accounts, and it does not collect your location, contacts or device identifiers. It has no ads and no analytics.</p>
+<p>The app never sees your Google password. It does not connect to bank accounts, and it does not collect your location, contacts or device identifiers. It has no ads and no advertising or usage analytics.</p>
 
 <h2>Where it's stored</h2>
-<p>Your data is stored in Google Firebase (Cloud Firestore) under your own account. Security rules allow only you to read or write it. A copy is kept on your phone so the app works offline. Data is encrypted in transit.</p>
+<p>Your data is stored in Google Firebase (Cloud Firestore) under your own account. Crash reports are stored in Firebase Crashlytics and kept for 90 days. Security rules allow only you to read or write it. A copy is kept on your phone so the app works offline. Data is encrypted in transit.</p>
 
 <h2>Sharing</h2>
 <p>Your data is not sold or shared with anyone. The developer does not look at users' spending.</p>
+
+<h2>Feedback</h2>
+<p>Settings → Send feedback opens your email app with the app version and phone model filled in. Nothing is sent unless you press Send.</p>
 
 <h2>Your choices</h2>
 <ul>
