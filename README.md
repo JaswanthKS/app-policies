@@ -1,0 +1,46 @@
+# App policies
+
+Privacy policies and account-deletion pages for the Budget Tracker, Data Tracker and A-List Tracker Android apps. These are the pages linked from each app's Google Play listing.
+
+**Live site:** https://apps.spacecuriosity.com
+
+## Pages
+
+| App | Privacy policy | Delete account / data |
+| --- | --- | --- |
+| Budget Tracker | [/budget-tracker/privacy/](https://apps.spacecuriosity.com/budget-tracker/privacy/) | [/budget-tracker/delete-account/](https://apps.spacecuriosity.com/budget-tracker/delete-account/) |
+| Data Tracker | [/data-tracker/privacy/](https://apps.spacecuriosity.com/data-tracker/privacy/) | Not needed (no account, data stays on the phone) |
+| A-List Tracker | [/a-list-tracker/privacy/](https://apps.spacecuriosity.com/a-list-tracker/privacy/) | [/a-list-tracker/delete-account/](https://apps.spacecuriosity.com/a-list-tracker/delete-account/) |
+
+The home page ([/](https://apps.spacecuriosity.com)) lists every app with links to its pages.
+
+## How it's built
+
+Plain static HTML with one shared stylesheet, no build step and no JavaScript. It follows the reader's light or dark mode.
+
+```
+index.html                         list of apps
+style.css                          shared styles
+<app>/privacy/index.html           privacy policy
+<app>/delete-account/index.html    how to delete an account and its data
+CNAME                              custom domain for GitHub Pages
+.nojekyll                          serve files as they are, without Jekyll
+```
+
+Each page lives in its own folder as `index.html`, so URLs end in a clean `/privacy/` or `/delete-account/`.
+
+## Hosting
+
+Served by **GitHub Pages** from the `main` branch, on the custom domain in [`CNAME`](CNAME). Anything merged to `main` is live within a minute or two. Keep the folder paths as they are, because the Play listings link to them.
+
+## Updating a policy
+
+1. Edit the page's `index.html` and change its **Last updated** date.
+2. If a new app needs pages, copy an existing app's folder, update the text, and add a card for it in `index.html`.
+3. Open a pull request and merge it to `main`.
+
+To preview locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
+
+## Contact
+
+Questions about these policies: contact@spacecuriosity.com
