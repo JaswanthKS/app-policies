@@ -1,6 +1,6 @@
 # App policies
 
-Privacy policies and account-deletion pages for the Budget Tracker, Data Tracker and A-List Tracker Android apps. These are the pages linked from each app's Google Play listing.
+Privacy policies and account-deletion pages for the Budget Tracker, Data Tracker, A-List Tracker and Apogee Android apps. These are the pages linked from each app's Google Play listing.
 
 **Live site:** https://apps.spacecuriosity.com
 
@@ -11,6 +11,7 @@ Privacy policies and account-deletion pages for the Budget Tracker, Data Tracker
 | Budget Tracker | [/budget-tracker/privacy/](https://apps.spacecuriosity.com/budget-tracker/privacy/) | [/budget-tracker/delete-account/](https://apps.spacecuriosity.com/budget-tracker/delete-account/) |
 | Data Tracker | [/data-tracker/privacy/](https://apps.spacecuriosity.com/data-tracker/privacy/) | Not needed (no account, data stays on the phone) |
 | A-List Tracker | [/a-list-tracker/privacy/](https://apps.spacecuriosity.com/a-list-tracker/privacy/) | [/a-list-tracker/delete-account/](https://apps.spacecuriosity.com/a-list-tracker/delete-account/) |
+| Apogee | [/apogee/privacy/](https://apps.spacecuriosity.com/apogee/privacy/) | [/apogee/delete-account/](https://apps.spacecuriosity.com/apogee/delete-account/) |
 
 The home page ([/](https://apps.spacecuriosity.com)) lists every app with links to its pages.
 
