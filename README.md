@@ -30,6 +30,12 @@ CNAME                              custom domain for GitHub Pages
 
 Each page lives in its own folder as `index.html`, so URLs end in a clean `/privacy/` or `/delete-account/`.
 
+## Local preview
+
+From the repository root, run `python -m http.server 8000 --bind 127.0.0.1`. Open [the local index](http://127.0.0.1:8000/) and follow each app link. Serving the repository root keeps the absolute stylesheet and directory paths working.
+
+Before publishing, compare [index.html](index.html) with the table above. Check all four privacy pages and three deletion pages on a narrow screen.
+
 ## Hosting
 
 Served by **GitHub Pages** from the `main` branch, on the custom domain in [`CNAME`](CNAME). Anything merged to `main` is live within a minute or two. Keep the folder paths as they are, because the Play listings link to them.
