@@ -18,21 +18,23 @@
 <ul>
 <li><b>If you sign in with Google: your name, email, profile photo and an account ID.</b> These come from Google sign-in and are used only to keep your data separate from other people's and to sync it across your phones. The app never sees your Google password.</li>
 <li><b>If you sign in with an email: your email address and an account ID.</b> They are used for the same purposes, and to email you a link to confirm your address or reset your password. These emails come from alist@spacecuriosity.com and are sent by Firebase. Your password is handled by Firebase Authentication and kept only in scrambled (hashed) form, so the developer can't see it.</li>
-<li><b>What you enter:</b> movie visits (title, date, theater, format, price, notes, star rating and concession spend), your watchlist, your membership payment amounts and your app settings.</li>
-<li><b>On your phone only:</b> your color choice, custom posters you picked, and the optional home-screen widget's summary. These do not leave the device.</li>
+<li><b>What you enter:</b> movie visits (title, date, showtime, theater, screen, format, language, ticket price and fees, notes, star rating, collectibles, and concession items with their cost and payment type), your watchlist, your lists (such as theaters and formats), and your membership price, charge day and payment amounts. The app never asks for card numbers.</li>
+<li><b>Settings that follow your account:</b> custom posters you picked and your background color.</li>
+<li><b>On your phone only:</b> your light or dark theme, reminder settings, and the optional home-screen widget's summary. The app does not send these to your account.</li>
 </ul>
 
 <h2>Where it's stored</h2>
-<p>Your sign-in is kept in Google Firebase Authentication, and your data is stored in Google Firebase (Cloud Firestore) under your own account ID. Security rules allow only you to read or write it. A copy is kept on your phone so the app works offline. Data is encrypted in transit. Google processes it as the service provider, and Google's privacy policy applies. The developer can technically access the database as the project administrator but does not look at or use your data.</p>
+<p>Your sign-in, including the link to your Google profile photo if you have one, is kept in Google Firebase Authentication, and your data is stored in Google Firebase (Cloud Firestore) under your own account ID. Security rules allow only you to read or write it. A copy is kept on your phone so the app works offline. Data is encrypted in transit. To keep sign-in secure and the service running, Firebase also receives your IP address and basic technical details (phone model, Android version and app details). Google processes all of this as the service provider, and Google's privacy policy applies. The developer can technically access the database as the project administrator but does not look at or use your data.</p>
 
 <h2>Third-party services</h2>
-<p><b>TMDB (The Movie Database).</b> To show posters, cast and movie details, the app sends movie titles and release years to the TMDB API and downloads images from TMDB. No account details or personal information are sent. TMDB's privacy policy applies to its service. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+<p><b>TMDB (The Movie Database).</b> To show posters, cast and movie details, the app sends the movie titles you enter or search for, and sometimes a release year, to the TMDB API and downloads images from TMDB. Your name, email and account ID are not sent. Like any website, TMDB can see your IP address. TMDB's privacy policy applies to its service. This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
 
 <h2>Backups and exports</h2>
 <p>If you create a JSON backup or an Excel export, the file is saved or shared where you choose. The developer has no access to it.</p>
+<p>If Android backup is turned on for your phone, Android may also keep a copy of the app's data in your own Google account. You control this in your phone's settings, and the developer has no access to it.</p>
 
 <h2>Permissions</h2>
-<p>The app uses the internet permission to sign in, sync with your account and load TMDB data.</p>
+<p>The app uses the internet permission to sign in, sync with your account and load TMDB data. If you allow notifications, it uses them for the reminders you see from the app; these are created on your phone. It does not ask for your location, contacts, camera or files.</p>
 
 <h2>Your choices</h2>
 <ul>
